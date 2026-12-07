@@ -7,4 +7,5 @@ requires-python = ">=3.11"
 dependencies = [
     "numba>=0.68.1",
     "numpy>=2.4.6",
+    "pandas>=3.1.2",
 ]
