@@ -2,9 +2,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+DATA_DIR = Path("data")
+
 
 def parse_instance(filepath):
-    tokens = Path(filepath).read_text(encoding="utf-8").split()
+    tokens = filepath.read_text(encoding="utf-8").split()
     n = int(tokens[0])
     L = int(tokens[1])
     V_total = int(tokens[2])
@@ -33,10 +35,10 @@ def parse_instance(filepath):
 
 
 def detect_subset(path_str):
-    upper = path_str.upper()
-    if "BP" in upper:
+    lower = path_str.lower()
+    if "bernardino" in lower:
         return "Subconjunto 1 (BP)"
-    if "TZ" in upper:
+    if "toulis" in lower:
         return "Subconjunto 2 (TZ)"
     return "Outro"
 
@@ -44,13 +46,14 @@ def detect_subset(path_str):
 def main():
     lines = [
         line.strip()
-        for line in Path("instancias.txt").read_text(encoding="utf-8").splitlines()
+        for line in Path("instances.txt").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
 
     records = []
     for path_str in lines:
-        row = parse_instance(path_str)
+        filepath = Path(path_str) if Path(path_str).exists() else DATA_DIR / path_str
+        row = parse_instance(filepath)
         row["subset"] = detect_subset(path_str)
         records.append(row)
 

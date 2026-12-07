@@ -1,0 +1,31 @@
+Subconjunto;Instancias;Atributo;Min;Media;Max
+Subconjunto 1 (BP);70;n;15.0;47.19;100.0
+Subconjunto 1 (BP);70;L;2.0;14.96;51.0
+Subconjunto 1 (BP);70;V_total;8.0;32.86;92.0
+Subconjunto 1 (BP);70;Q;35.0;386.5;3000.0
+Subconjunto 1 (BP);70;K;1.0;5.0;15.0
+Subconjunto 1 (BP);70;n_l_mean;1.8;4.79;11.0
+Subconjunto 1 (BP);70;v_l_mean;1.14;3.26;8.5
+Subconjunto 1 (BP);70;d_l_mean;14.5;55.14;1097.5
+Subconjunto 1 (BP);70;visit_ratio;0.31;0.7;1.0
+Subconjunto 1 (BP);70;cap_tightness;0.53;0.88;1.0
+Subconjunto 2 (TZ);26;n;150.0;244.23;400.0
+Subconjunto 2 (TZ);26;L;15.0;70.58;200.0
+Subconjunto 2 (TZ);26;V_total;68.0;148.38;331.0
+Subconjunto 2 (TZ);26;Q;220.0;264.62;300.0
+Subconjunto 2 (TZ);26;K;4.0;10.73;22.0
+Subconjunto 2 (TZ);26;n_l_mean;2.0;5.28;10.0
+Subconjunto 2 (TZ);26;v_l_mean;1.29;2.89;7.07
+Subconjunto 2 (TZ);26;d_l_mean;14.5;17.58;18.97
+Subconjunto 2 (TZ);26;visit_ratio;0.33;0.61;0.87
+Subconjunto 2 (TZ);26;cap_tightness;0.8;0.94;1.0
+Total;96;n;15.0;100.55;400.0
+Total;96;L;2.0;30.02;200.0
+Total;96;V_total;8.0;64.15;331.0
+Total;96;Q;35.0;353.49;3000.0
+Total;96;K;1.0;6.55;22.0
+Total;96;n_l_mean;1.8;4.92;11.0
+Total;96;v_l_mean;1.14;3.16;8.5
+Total;96;d_l_mean;14.5;44.97;1097.5
+Total;96;visit_ratio;0.31;0.68;1.0
+Total;96;cap_tightness;0.53;0.9;1.0
